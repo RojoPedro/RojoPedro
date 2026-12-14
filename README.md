@@ -17,8 +17,9 @@ My core focus is building maintainable **.NET / C#** desktop and backend systems
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
 | **[Stadium Booking WPF](https://github.com/RojoPedro/stadium-booking-wpf-patterns)** | Modular 3D stadium booking desktop app built with pure MVVM, GoF Design Patterns (Strategy, Factory Method, Decorator, Observer) & 19 xUnit tests | C#, .NET 10, WPF, Viewport3D, xUnit |
+| **[Outlinked](https://github.com/RojoPedro/linkedin-posts-automation)** · [Live](https://www.pedrorojo.com) | Autonomous AI editorial & publishing platform — RSS curation, Gemini content engine, Satori/PDF carousels, LinkedIn & Instagram APIs, QStash scheduling & Telegram/WhatsApp 1-click approval | Next.js 15, TypeScript, Gemini AI, Supabase, Upstash QStash |
 | **[BancaRojo](https://github.com/RojoPedro/bancarojo)** | Containerized banking REST API with JWT authentication, accounts, `@Transactional` transfers & fraud detection | Java 21, Spring Boot 3.5, Spring Security, PostgreSQL, Redis, Docker |
-| **[Flight Visualizer ESP32](https://github.com/RojoPedro/FlightVisualizer-ESP32)** | Digital cockpit flight visualizer & voice assistant delivered to **Alpi Aviation** for ultralight aircraft | ESP32, C/C++, LVGL |
+| **[Flight Visualizer ESP32](https://github.com/RojoPedro/FlightVisualizer-ESP32)** | Digital cockpit flight visualizer & voice assistant delivered to **Alpi Aviation** for ultralight aircraft | ESP32-S3, C/C++, FreeRTOS, LVGL |
 
 ---
 
